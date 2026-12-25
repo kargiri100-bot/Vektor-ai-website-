@@ -1,0 +1,6 @@
+{
+  "name": "Vektor AI",
+  "description": "Custom WhatsApp AI chatbots and automated booking workflows for clinics, wellness studios, and local businesses in the UAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
